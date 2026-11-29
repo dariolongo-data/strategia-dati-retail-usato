@@ -4,6 +4,8 @@
 
 *Group project for the start2impact Master in Data Science, Analytics and AI Agents: a 90-day data strategy for a second-hand retailer, with KPIs, a four-tab dashboard wireframe and an audit of four AI tools. Graded 460/500.*
 
+`Data strategy` `KPI tree` `Dashboard wireframe` `Roadmap a 90 giorni` `Audit di strumenti AI`
+
 ![Scheda 01 della dashboard: una vista per ogni possibile causa del basso riacquisto](immagini/dashboard-1-riacquisto.png)
 
 ## Il problema
@@ -116,3 +118,8 @@ Il materiale del gruppo è pubblicato con il consenso di Francesco Dragone e Pie
 ## Contesto
 
 Progetto di gruppo "Costruisci una strategia dati" del Master start2impact in Data Science, Analytics e Agenti AI, consegnato a novembre 2026 e valutato 460/500. ReUso e i suoi numeri vengono dalla traccia del caso di studio; i dataset dell'audit sono interamente sintetici e non rappresentano clienti reali.
+
+## Autore
+
+**Dario Longo**, Data Analyst in formazione · Master start2impact<br>
+[LinkedIn](https://www.linkedin.com/in/dariolongo1) · [GitHub](https://github.com/dariolongo-data) · [Email](mailto:dariolongo1@gmail.com)
